@@ -1,0 +1,97 @@
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #c7edff;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 0;
+}
+h1 
+{
+  color: #333;
+  margin-top: 30px;
+}
+.todo-container 
+{
+  background: #ffffff;
+  padding: 20px 25px;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  width: 300px;
+  text-align: center;
+  margin-top: 20px;
+}
+input[type="text"] 
+{
+  width: 70%;
+  padding: 8px;
+  border: 2px solid #7fa9f8;
+  border-radius: 8px;
+  outline: none;
+  font-size: 14px;
+}
+button 
+{
+  background: #7fa9f8;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+button:hover {
+  background-color: #1c6bfe;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+  text-align: left;
+}
+
+
+li 
+{
+  background: #f3f8ff;
+  padding: 8px 10px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+li input[type="checkbox"] 
+{
+  margin-right: 8px;
+  accent-color: #7fa9f8;
+}
+
+li span {
+  flex: 1;
+  margin-right: 8px;
+}
+
+li span.done 
+{
+  text-decoration: line-through;
+  color: gray;
+}
+
+.del-btn 
+{
+  background: transparent;
+  border: none;
+  color: #ff4d4d;
+  font-size: 16px;
+  cursor: pointer;
+}
+.empty 
+{
+  color: #555;
+  font-size: 14px;
+  margin-top: 10px;
+}
